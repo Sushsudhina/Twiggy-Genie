@@ -2,8 +2,9 @@ fastapi
 uvicorn[standard]
 sqlalchemy
 pydantic
-mcp
+mcp==1.30.0
 httpx
 python-jose[cryptography]
 pwdlib[argon2]
 python-dotenv
+python-multipart
